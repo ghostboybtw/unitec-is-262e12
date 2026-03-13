@@ -1,0 +1,43 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application262E12", "src\Application262E12\Application262E12.csproj", "{AECC0542-5CCC-DB9E-62C2-32E6A72F6DAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp262E12", "src\ConsoleApp262E12\ConsoleApp262E12.csproj", "{A7FC8871-9922-F7D7-088E-5AE34D6B7121}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApp262E12", "src\WebApp262E12\WebApp262E12.csproj", "{0ADB350E-F893-9F81-2D73-21758AF7D4DD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AECC0542-5CCC-DB9E-62C2-32E6A72F6DAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AECC0542-5CCC-DB9E-62C2-32E6A72F6DAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AECC0542-5CCC-DB9E-62C2-32E6A72F6DAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AECC0542-5CCC-DB9E-62C2-32E6A72F6DAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7FC8871-9922-F7D7-088E-5AE34D6B7121}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7FC8871-9922-F7D7-088E-5AE34D6B7121}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7FC8871-9922-F7D7-088E-5AE34D6B7121}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7FC8871-9922-F7D7-088E-5AE34D6B7121}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0ADB350E-F893-9F81-2D73-21758AF7D4DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ADB350E-F893-9F81-2D73-21758AF7D4DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ADB350E-F893-9F81-2D73-21758AF7D4DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ADB350E-F893-9F81-2D73-21758AF7D4DD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AECC0542-5CCC-DB9E-62C2-32E6A72F6DAD} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{A7FC8871-9922-F7D7-088E-5AE34D6B7121} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{0ADB350E-F893-9F81-2D73-21758AF7D4DD} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FDF97BA2-8A4C-4094-960E-0EDAC8197351}
+	EndGlobalSection
+EndGlobal
